@@ -31,7 +31,7 @@
 
 ## 最新版本
 
-[下载最新版本 v1.10.2](https://github.com/wangdage1949/rdziben/releases/tag/v1.10.2)
+🚀 **最新版本：[v1.10.2](https://github.com/wangdage1949/rdziben/releases/tag/v1.10.2)**
 
 ### 视频演示
 
