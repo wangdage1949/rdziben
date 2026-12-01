@@ -29,6 +29,10 @@
 
 4， Ai实盘接管，它可以7*24小时给你意见，帮你分析。一套软件实现了新闻源自定义，Ai模型自定义，订单簿异动，指标监控，策略执行，语音播报，真正做到Ai完全按照你设计好的标准去执行，守规矩，不抱怨，不偷懒，耐得住寂寞，也守得住繁华，正真成为你信得过的交易助手。
 
+## 最新版本
+
+[下载最新版本 v1.10.2](https://github.com/wangdage1949/rdziben/releases/tag/v1.10.2)
+
 ### 视频演示
 
 [![视频演示](https://img.youtube.com/vi/d5PAx_w0khI/0.jpg)](https://www.youtube.com/watch?v=d5PAx_w0khI)
